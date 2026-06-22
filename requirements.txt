@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+matplotlib
+# CAD kernel for B-rep STEP export (OpenCASCADE python bindings)
+cadquery-ocp

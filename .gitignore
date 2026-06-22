@@ -1,0 +1,36 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Trained model artifacts (regenerable via `python -m geoml.train`) ----
+runs/*.joblib
+
+# ---- Generated outputs (regenerable; keep the folder) ----
+outputs/*.step
+outputs/*.stl
+outputs/*.png
+outputs/design_*.json
+outputs/metrics.json
+!outputs/.gitkeep
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+!runs/.gitkeep
